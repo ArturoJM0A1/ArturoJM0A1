@@ -27,11 +27,11 @@
 ## TECH_STACK.dll
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,lit,java,spring,php,mysql,aws" />
+  <img src="https://skillicons.dev/icons?i=react,angular,lit,.net,java,spring,php,mysql,aws" />
 </p>
 
 <p align="center">
-  <strong>Frontend</strong> · React · Angular · Lit
+  <strong>Frontend</strong> · React · Angular · Lit · .NET
   <br>
   <strong>Backend</strong> · Java · Spring Boot · PHP
   <br>
