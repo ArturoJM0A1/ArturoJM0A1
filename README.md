@@ -74,7 +74,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arturojuarezmonroy.vercel.app/">
+  <a href="https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png">
     <strong>→ Visitar sitio</strong>
   </a>
 </p>
