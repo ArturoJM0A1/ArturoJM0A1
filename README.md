@@ -60,7 +60,7 @@
 <p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
-      src="https://arturojuarezmonroy.vercel.app/r2d2/pat.png"
+      src="https://arturojuarezmonroy.vercel.app/footerlaptop/Imglaptoplight.png"
       width="450"
     />
   </a>
@@ -83,7 +83,7 @@
 <p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
-      src="https://arturojuarezmonroy.vercel.app/r2d2/r2d2trazonochedisparo.gif"
+       src="https://arturojuarezmonroy.vercel.app/r2d2/pat.png"
       width="155"
     />
   </a>
