@@ -83,7 +83,7 @@
 <p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
-       src="arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
+       src="https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
       width="155"
     />
   </a>
