@@ -3,7 +3,7 @@
 <!-- ║             ARTURO JUÁREZ MONROY | GITHUB PROFILE           ║ -->
 
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
-
+ 
 <h1 align="center">Arturo Juárez Monroy</h1>
 
 <h3 align="center">Ingeniero de Software</h3>
