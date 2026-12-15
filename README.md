@@ -27,7 +27,7 @@
 ## TECH_STACK.dll
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,lit,.net,java,spring,php,mysql,aws" />
+  <img src="https://skillicons.dev/icons?i=react,angular,lit,net,java,spring,php,mysql,aws" />
 </p>
 
 <p align="center">
