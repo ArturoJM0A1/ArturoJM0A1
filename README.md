@@ -24,37 +24,6 @@
 
 ---
 
-## TECH_STACK.dll
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,lit,net,java,spring,php,mysql,aws" />
-</p>
-
-<p align="center">
-  <strong>Frontend</strong> · React · Angular · Lit · .NET
-  <br>
-  <strong>Backend</strong> · Java · Spring Boot · PHP
-  <br>
-  <strong>Base de datos</strong> · SQL · MySQL
-  <br>
-  <strong>Nube</strong> AWS
-</p>
-
----
-
-## LO QUE DESARROLLO
-
-* :globe_with_meridians: Aplicaciones web Full Stack
-* :art: Interfaces modernas para aplicaciones web
-* 🧩 Componentes web
-* :coffee: APIs y servicios backend
-* :floppy_disk: Aplicaciones basadas en bases de datos
-* :link: APIs REST e integración de sistemas
-* :building_construction: Soluciones de software enfocadas en mantenibilidad y escalabilidad
-* 🖥️ Desarrollo backend con Java, PHP y un poco de C#
-
----
-
 ## WEBSITE
 
 <p align="center">
@@ -78,6 +47,22 @@
   </a>
 </p>
 
+## TECH_STACK.dll
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,angular,lit,net,java,spring,php,mysql,aws" />
+</p>
+
+<p align="center">
+  <strong>Frontend</strong> · React · Angular · Lit · .NET
+  <br>
+  <strong>Backend</strong> · Java · Spring Boot · PHP
+  <br>
+  <strong>Base de datos</strong> · SQL · MySQL
+  <br>
+  <strong>Nube</strong> AWS
+</p>
+
+---
 
 
