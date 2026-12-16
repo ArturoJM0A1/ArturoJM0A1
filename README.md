@@ -10,7 +10,7 @@
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
        src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
-      width="90"
+      width="108"
     />
   </a>
 </p>
