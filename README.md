@@ -1,30 +1,3 @@
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-
-<!-- ║             ARTURO JUÁREZ MONROY | GITHUB PROFILE           ║ -->
-
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
- 
-<h1 align="center">Arturo Juárez Monroy</h1>
-
-<h3 align="center">Ingeniero de Software</h3>
-
-<p align="center">
-  Desarrollo aplicaciones web, servicios backend y soluciones de software.
-</p>
-
-<p align="center">
-  <a href="https://arturojuarezmonroy.vercel.app/">:globe_with_meridians: Sitio web</a>
-  •
-  <a href="https://www.linkedin.com/in/arturojuarezmonroy/">:briefcase: LinkedIn</a>
-  •
-  <a href="https://github.com/ArturoJM0A1">:computer: GitHub</a>
-  •
-  <a href="mailto:juarezmonroyarturo574@gmail.com">:email: Correo</a>
-</p>
-
----
-
-## WEBSITE
 
 <p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
