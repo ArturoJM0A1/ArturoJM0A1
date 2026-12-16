@@ -9,12 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://arturojuarezmonroy.vercel.app/">
-    <strong>→ Visitar sitio</strong>
-  </a>
-</p>
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=react,angular,lit,net,java,spring,php,mysql,aws" />
 </p>
 
