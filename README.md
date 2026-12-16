@@ -17,17 +17,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,angular,lit,net,java,spring,php,mysql,aws" />
 </p>
-
-<p align="center">
-  <strong>Frontend</strong> · React · Angular · Lit · .NET
-  <br>
-  <strong>Backend</strong> · Java · Spring Boot · PHP
-  <br>
-  <strong>Base de datos</strong> · SQL · MySQL
-  <br>
-  <strong>Nube</strong> AWS
-</p>
-
 ---
 
 
