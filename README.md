@@ -1,12 +1,4 @@
 
-<p align="center">
-  <a href="https://arturojuarezmonroy.vercel.app/">
-    <img
-       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
-      width="60"
-    />
-  </a>
-</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,angular,lit,net,java,spring,php,mysql,aws" />
@@ -14,3 +6,11 @@
 
 
 
+<p align="center">
+  <a href="https://arturojuarezmonroy.vercel.app/">
+    <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
+      width="90"
+    />
+  </a>
+</p>
