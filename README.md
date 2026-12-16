@@ -2,8 +2,8 @@
 <p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
-       src= "https://raw.githubusercontent.com/ArturoJM0A1/arturojuarezmonroy/refs/heads/main/public/r2d2/Arturo%20Ju%C3%A1rez%20Monroy.png?token=GHSAT0AAAAAAEUIXMDCNXSVWCKKOVT5TWAK2ZDCYEA"
-      width="270"
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
+      width="60"
     />
   </a>
 </p>
