@@ -9,12 +9,6 @@
 </p>
 
 <p align="center">
-  <strong>Mi sitio web personal</strong>
-  <br>
-  Proyectos · Experiencia · Tecnologías · Contacto
-</p>
-
-<p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
     <strong>→ Visitar sitio</strong>
   </a>
