@@ -20,5 +20,28 @@
        src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2pecera.png"
       width="108"
     />
+        <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2.png"
+      width="108"
+    />   <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2bock.png"
+      width="108"
+    />   <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2kamikaze.png"
+      width="108"
+    />   <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2services.png"
+      width="108"
+    />   <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/selfie1.png"
+      width="108"
+    /> <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2sherif_color-transpar.png"
+      width="108"
+    />
+     <img
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2silbando-transp.png"
+      width="108"
+    />
   </a>
 </p>
