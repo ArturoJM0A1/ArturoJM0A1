@@ -37,11 +37,11 @@
       width="99"
     /> <img
        src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2sherif_color-transpar.png"
-      width="95"
+      width="92"
     />
      <img
        src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2silbando-transp.png"
-      width="133"
+      width="90"
     />
   </a>
 </p>
