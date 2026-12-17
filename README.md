@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
-       src= "https://arturojuarezmonroy.vercel.app/r2d2/Arturo Juarez Monroy.png"
+       src= "https://arturojuarezmonroy.vercel.app/r2d2/programming and technology.png"
       width="380"
     />
   </a>
