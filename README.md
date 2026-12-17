@@ -25,7 +25,7 @@
       width="98"
     />   <img
        src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2bock.png"
-      width="100"
+      width="103"
     />   <img
        src= "https://arturojuarezmonroy.vercel.app/r2d2/r2d2kamikaze.png"
       width="108"
