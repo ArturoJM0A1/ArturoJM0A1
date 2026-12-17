@@ -2,7 +2,7 @@
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
        src= "https://arturojuarezmonroy.vercel.app/r2d2/Arturo%20Ju%C3%A1rez%20Monroy.png"
-      width="408"
+      width="380"
     />
   </a>
 </p>
