@@ -23,7 +23,7 @@
   <a href="https://arturojuarezmonroy.vercel.app/">
     <img
       src="https://arturojuarezmonroy.vercel.app/r2d2/r2d2silbando-transp.png"
-      width="90"
+      width="88"
       alt="R2-D2 Whistling"
     />
     <img
@@ -53,12 +53,12 @@
     />
     <img
       src="https://arturojuarezmonroy.vercel.app/r2d2/selfie1.png"
-      width="99"
+      width="96"
       alt="R2-D2 Selfie"
     />
     <img
       src="https://arturojuarezmonroy.vercel.app/r2d2/r2d2sherif_color-transpar.png"
-      width="92"
+      width="90"
       alt="R2-D2 Sheriff"
     />
   </a>
